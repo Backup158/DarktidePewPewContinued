@@ -354,7 +354,7 @@ local function update_ranged_automatic_sound_effects(weapon_to_be_changed)
     local play_new_ranged_braced_shooting_auto = nil
     local stop_new_ranged_braced_shooting_auto = nil
 
-    if RANGED_SHOOTING_SOUND_EFFECTS[new_ranged_shooting_sfx].braced then
+    if RANGED_SHOOTING_SOUND_EFFECTS[new_ranged_shooting_sfx] and RANGED_SHOOTING_SOUND_EFFECTS[new_ranged_shooting_sfx].braced then
         play_new_ranged_braced_shooting_auto = "wwise/events/weapon/play_" .. RANGED_SHOOTING_SOUND_EFFECTS[new_ranged_shooting_sfx].braced
         stop_new_ranged_braced_shooting_auto = "wwise/events/weapon/stop_" .. RANGED_SHOOTING_SOUND_EFFECTS[new_ranged_shooting_sfx].braced
     end
