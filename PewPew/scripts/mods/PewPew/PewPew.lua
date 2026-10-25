@@ -355,7 +355,7 @@ local function update_ranged_automatic_sound_effects(weapon_to_be_changed)
 
     local sound_is_different = (play_new_ranged_shooting_auto ~= PlayerCharacterSoundEventAliases.play_ranged_shooting.events[weapon_to_be_changed])
 
-    if sound_is_different then
+    if sound_is_different and RANGED_SHOOTING_SOUND_EFFECTS[new_ranged_shooting_sfx] then
         load_resource(play_new_ranged_shooting_auto, function (loaded_package_name)
             PlayerCharacterSoundEventAliases.play_ranged_shooting.events[weapon_to_be_changed] = loaded_package_name
         end)
