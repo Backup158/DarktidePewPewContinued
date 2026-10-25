@@ -43,10 +43,6 @@ local PlayerCharacterSoundEventAliases = require("scripts/settings/sound/player_
 -- Copy unedited Line Effects for later reference
 local original_player_line_effects = table_clone(PlayerLineEffects)
 local original_minion_line_effects = table_clone(MinionLineEffects)
-if MODDER_DEBUG and debug_mode_enabled then
-    table_dump(original_player_line_effects, "ORIGINAL PLAYER LINE EFFECTS OWO NOTICES BULGE", 20)
-    table_dump(original_minion_line_effects, "ORIGINAL MINION LINE EFFECTS OWO NOTICES BULGE", 20)
-end
 
 -- #########################################
 -- Mod Data
@@ -70,6 +66,11 @@ local MINION_LINE_EFFECTS_LOOKUP = mod.MINION_LINE_EFFECTS_LOOKUP
 local original_PCSEA_ranged_effects = mod.original_PCSEA_ranged_effects
 local swing_tables = mod.swing_tables
 local original_PCSEA_melee_effects = mod.original_PCSEA_melee_effects
+
+if MODDER_DEBUG and debug_mode_enabled then
+    table_dump(original_player_line_effects, "ORIGINAL PLAYER LINE EFFECTS OWO NOTICES BULGE", 20)
+    table_dump(original_minion_line_effects, "ORIGINAL MINION LINE EFFECTS OWO NOTICES BULGE", 20)
+end
 
 -- Widget Data
 local player_line_effects_widgets = mod.player_line_effects_widgets
