@@ -27,6 +27,7 @@ local table_clone = table.clone
 local table_insert = table.insert
 local table_find_by_key = table.find_by_key
 local table_contains = table.contains
+local table_dump = table.dump
 local string = string
 local string_find = string.find
 local string_regex_sub = string.gsub
@@ -43,8 +44,8 @@ local PlayerCharacterSoundEventAliases = require("scripts/settings/sound/player_
 local original_player_line_effects = table_clone(PlayerLineEffects)
 local original_minion_line_effects = table_clone(MinionLineEffects)
 if MODDER_DEBUG and debug_mode_enabled then
-    table.dump(original_player_line_effects, "ORIGINAL PLAYER LINE EFFECTS OWO NOTICES BULGE", 20)
-    table.dump(original_minion_line_effects, "ORIGINAL MINION LINE EFFECTS OWO NOTICES BULGE", 20)
+    table_dump(original_player_line_effects, "ORIGINAL PLAYER LINE EFFECTS OWO NOTICES BULGE", 20)
+    table_dump(original_minion_line_effects, "ORIGINAL MINION LINE EFFECTS OWO NOTICES BULGE", 20)
 end
 
 -- #########################################
@@ -310,11 +311,11 @@ local function update_line_effects(line_effects_to_be_changed)
     notify_if_debug("Changing line effect done")
     if MODDER_DEBUG and debug_mode_enabled then 
         if not current_effect_is_minion then
-            table.dump(PlayerLineEffects[line_effects_to_be_changed], "Original: After changing line effect. owo notices bulge.", 20)
+            table_dump(PlayerLineEffects[line_effects_to_be_changed], "Original: After changing line effect. owo notices bulge.", 20)
         else
-            table.dump(MinionLineEffects[line_effects_to_be_changed], "Original: After changing line effect. owo notices bulge.", 20)
+            table_dump(MinionLineEffects[line_effects_to_be_changed], "Original: After changing line effect. owo notices bulge.", 20)
         end
-        table.dump(line_effects_file_to_change[line_effects_to_be_changed], "After changing line effect. owo notices bulge.", 20)
+        table_dump(line_effects_file_to_change[line_effects_to_be_changed], "After changing line effect. owo notices bulge.", 20)
     end
 end
 
