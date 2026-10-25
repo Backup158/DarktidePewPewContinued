@@ -1,3 +1,7 @@
+# 1.17.1 - 2026-10-25
+## Fixed
+- Improved error handling assigning sounds
+
 # 1.17.0 - 2026-09-29 - Depths of the Damned
 *Update requires settings to be redone for Special Shot options!*
 ## Added
