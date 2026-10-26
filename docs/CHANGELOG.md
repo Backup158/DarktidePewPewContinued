@@ -1,3 +1,7 @@
+# 1.17.2 - 2026-10-25
+## Fixed
+- Forgot about string safety xd
+
 # 1.17.1 - 2026-10-25
 ## Fixed
 - Improved error handling assigning sounds

@@ -363,22 +363,28 @@ local function update_ranged_automatic_sound_effects(weapon_to_be_changed)
         load_resource(stop_new_ranged_shooting_auto, function (loaded_package_name)
             PlayerCharacterSoundEventAliases.stop_ranged_shooting.events[weapon_to_be_changed] = loaded_package_name
         end)
-        local play_new_ranged_braced_shooting_auto = "wwise/events/weapon/play_" .. RANGED_SHOOTING_SOUND_EFFECTS[new_ranged_shooting_sfx].braced
-        load_resource(play_new_ranged_braced_shooting_auto, function (loaded_package_name)
-            PlayerCharacterSoundEventAliases.play_ranged_braced_shooting.events[weapon_to_be_changed] = loaded_package_name
-        end)
-        local stop_new_ranged_braced_shooting_auto = "wwise/events/weapon/stop_" .. RANGED_SHOOTING_SOUND_EFFECTS[new_ranged_shooting_sfx].braced
-        load_resource(stop_new_ranged_braced_shooting_auto, function (loaded_package_name)
-            PlayerCharacterSoundEventAliases.stop_ranged_braced_shooting.events[weapon_to_be_changed] = loaded_package_name
-        end)
-        local play_new_ranged_pre_loop_shot = "wwise/events/weapon/play_" .. RANGED_SHOOTING_SOUND_EFFECTS[new_ranged_shooting_sfx].pre_loop_shot
-        load_resource(play_new_ranged_pre_loop_shot, function (loaded_package_name)
-            PlayerCharacterSoundEventAliases.ranged_pre_loop_shot.events[weapon_to_be_changed] = loaded_package_name
-        end)
-        local play_ranged_single_shot = "wwise/events/weapon/play_" .. RANGED_SHOOTING_SOUND_EFFECTS[new_ranged_shooting_sfx].single_shot
-        load_resource(play_ranged_single_shot, function (loaded_package_name)
-            PlayerCharacterSoundEventAliases.ranged_single_shot.events[weapon_to_be_changed] = loaded_package_name
-        end)
+        if RANGED_SHOOTING_SOUND_EFFECTS[new_ranged_shooting_sfx].braced then
+            local play_new_ranged_braced_shooting_auto = "wwise/events/weapon/play_" .. RANGED_SHOOTING_SOUND_EFFECTS[new_ranged_shooting_sfx].braced
+            load_resource(play_new_ranged_braced_shooting_auto, function (loaded_package_name)
+                PlayerCharacterSoundEventAliases.play_ranged_braced_shooting.events[weapon_to_be_changed] = loaded_package_name
+            end)
+            local stop_new_ranged_braced_shooting_auto = "wwise/events/weapon/stop_" .. RANGED_SHOOTING_SOUND_EFFECTS[new_ranged_shooting_sfx].braced
+            load_resource(stop_new_ranged_braced_shooting_auto, function (loaded_package_name)
+                PlayerCharacterSoundEventAliases.stop_ranged_braced_shooting.events[weapon_to_be_changed] = loaded_package_name
+            end)
+        end
+        if RANGED_SHOOTING_SOUND_EFFECTS[new_ranged_shooting_sfx].pre_loop_shot then
+            local play_new_ranged_pre_loop_shot = "wwise/events/weapon/play_" .. RANGED_SHOOTING_SOUND_EFFECTS[new_ranged_shooting_sfx].pre_loop_shot
+            load_resource(play_new_ranged_pre_loop_shot, function (loaded_package_name)
+                PlayerCharacterSoundEventAliases.ranged_pre_loop_shot.events[weapon_to_be_changed] = loaded_package_name
+            end)
+        end
+        if RANGED_SHOOTING_SOUND_EFFECTS[new_ranged_shooting_sfx].single_shot then
+            local play_ranged_single_shot = "wwise/events/weapon/play_" .. RANGED_SHOOTING_SOUND_EFFECTS[new_ranged_shooting_sfx].single_shot
+            load_resource(play_ranged_single_shot, function (loaded_package_name)
+                PlayerCharacterSoundEventAliases.ranged_single_shot.events[weapon_to_be_changed] = loaded_package_name
+            end)
+        end
     end
 end
 
