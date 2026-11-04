@@ -56,12 +56,13 @@ local add_effect_from_original_if_not_found = mod.add_effect_from_original_if_no
 -- ######################
 -- To avoid name collision in settings
 -- TODO: Implement this. This will reset the mod settings, so I'll call that v2.0.0
-mod.weapon_name_prefixes = {
+local weapon_name_prefixes = {
 	special = "SPECIAL_SHOT_",
 	ranged_auto = "RANGED_AUTO_",
 	ranged_single = "RANGED_SINGLE_",
 	melee = "MELEE_",
 }
+mod.weapon_name_prefixes = weapon_name_prefixes
 
 -- ######################
 -- Line Effects - Minion
