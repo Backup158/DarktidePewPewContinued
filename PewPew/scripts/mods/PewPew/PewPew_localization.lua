@@ -227,6 +227,12 @@ local localizations = {
 	galvanic_beam = { 
 		en = "Galvanic Trail", 
 	},
+	crossbow_bolt_trail = { 
+		en = "Crossbow Bolt", 
+	},
+	crossbow_holy_bolt_trail = { 
+		en = "Crossbow Holy Bolt", 
+	},
 
 	renegade_twin_captain_las_pistol_lasbeam = { 
 		en = "Scab Captain Laspistol Beam", 
@@ -393,6 +399,9 @@ local localizations = {
 	weapon_autopistol = { 
 		en = get_full_weapon_name_localized("autopistol_p1_m1") 
 	},
+	crossbow_p1_fire = { 
+		en = get_full_weapon_name_localized("crossbow_p1_m1") 
+	},
 	weapon_dual_autopistols = { 
 		en = get_full_weapon_name_localized("dual_autopistols_p1_m1") 
 	},
@@ -435,9 +444,13 @@ local localizations = {
 	weapon_laspistol = { 
 		en = get_full_weapon_name_localized("laspistol_p1_m1") 
 	},
+	meltagun_fire_v2 = { 
+		en = get_full_weapon_name_localized("meltagun_p1_m1") 
+	},
 	missile_launcher = { 
-		en = Localize("loc_talent_broker_blitz_missile_launcher") 
-	}, -- WHY DOESN'T THIS WORK
+		--en = Localize("loc_talent_broker_blitz_missile_launcher")  -- WHY DOESN'T THIS WORK
+		en = "Hive Scum Boom Bringer"
+	}, 
 	outlaw_missile_launcher_fire = { 
 		en = Localize("loc_talent_broker_blitz_missile_launcher") 
 	},

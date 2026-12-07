@@ -1,3 +1,17 @@
+# 1.18.0 - 2026-12-07 - Sisters Novitiates
+## Added
+- Line effect
+    - `crossbow_bolt_trail`
+    - `crossbow_holy_bolt_trail`
+- Weapons
+    - `meltagun_p1_m1` - Meltagun
+    - `flamer_pistol_p1_m1` - Hand Flamer
+    - `crossbow_p1_m1` - Stakethrower
+    - `maul_2h_p1_m1` - Mace of the Righteous
+    - `chainsword_2h_p2_m1` - Penitent Eviscerator
+    - `combatsword_shield_p1_m1`, `combatsword_shield_p1_m2` - Novitiate Blade and Shield
+    - `combatsword_p4_m1`, `combatsword_p4_m2` - Novitiate Blade
+
 # 1.17.2 - 2026-10-25
 ## Fixed
 - Forgot about string safety xd

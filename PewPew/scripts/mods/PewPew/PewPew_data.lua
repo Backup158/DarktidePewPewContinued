@@ -83,6 +83,8 @@ local LINE_EFFECTS_OPTIONS = {
 	{ text="phosphor_beam" },
 	{ text="arc_beam" },
 	{ text="galvanic_beam" },
+	{ text="crossbow_bolt_trail" },
+	{ text="crossbow_holy_bolt_trail" },
 }
 
 -- for dev use to see what's new
@@ -157,6 +159,7 @@ local SINGLE_SHOT_SOUND_EFFECTS_OPTIONS = {
 	{ text="weapon_silence" }, -- "wwise/events/weapon/play_weapon_silence" is the default silent sound
 	{ text="arc_rifle_p1_m1_fire_single" }, -- arc_rifle_p1_m1
 	{ text="weapon_autopistol" }, -- autopistol_p1_m1
+	{ text="crossbow_p1_fire" }, -- crossbow_p1_m1
 	{ text="weapon_dual_autopistols"}, -- dual_autopistols_p1_m1
 	{ text="dual_stubpistols_p1_m1_single"},
 	{ text="autogun_p3_m1_single" },
@@ -176,6 +179,7 @@ local SINGLE_SHOT_SOUND_EFFECTS_OPTIONS = {
 	{ text="lasgun_p2_m1" },
 	{ text="lasgun_p2_m2" },
 	{ text="lasgun_p2_m3" },
+	{ text="meltagun_fire_v2" }, -- meltagun_p1_m1
 	{ text="outlaw_missile_launcher_fire" }, -- missile_launcher, Hive Scum blitz
 	{ text="weapon_needle_pistol" }, -- needlepistol_p1_m1-3
 	{ text="blast_pistol_single" }, -- phosphor_pistol_p1_m1
@@ -261,6 +265,8 @@ local line_effects_widgets = {
 		{ setting_id="phosphor_beam" },
 		{ setting_id="arc_beam" },
 		{ setting_id="galvanic_beam" },
+		{ setting_id="crossbow_bolt_trail" },
+		{ setting_id="crossbow_holy_bolt_trail" },
 	},
 	minion = {
 		{ setting_id="renegade_twin_captain_las_pistol_lasbeam" },
@@ -315,6 +321,7 @@ local sound_effects_widgets = {
 	{ setting_id="autogun_p2_m2", default_value="autogun_p2_m2_auto" },	
 	{ setting_id="autogun_p2_m3", default_value="autogun_p2_m3_auto" },
 	{ setting_id="flamer_p1_m1", default_value="flamethrower_fire_loop" },
+	{ setting_id="flamer_pistol_p1_m1", default_value="flamethrower_fire_loop" },
 	{ setting_id="forcestaff_p2_m1", default_value="forcestaff_warp_fire" },
 	-- { setting_id="forcestaff_p2_m2", default_value="forcestaff_warp_fire" }, -- Unreleased
 	{ setting_id="forcestaff_p3_m1", default_value="psyker_chain_lightning" },
@@ -343,6 +350,7 @@ local single_shot_sound_effects_widgets = {
 	-- { setting_id="bot_laspistol_killshot", default_value="weapon_laspistol" },
 	-- { setting_id="bot_lasgun_killshot", default_value="weapon_lasgun_p1_m1" },
 	-- { setting_id="bot_autogun_killshot", default_value="autogun_p3_m1_single" },
+	{ setting_id="crossbow_p1_m1", default_value="crossbow_p1_fire" },
 	{ setting_id="forcestaff_p1_m1", default_value="psyker_smite_fire" },
 	{ setting_id="forcestaff_p4_m1", default_value="psyker_smite_fire" },
 	{ setting_id="galvanic_rifle_p1_m1", default_value="weapon_galvanic_rifle" },
@@ -357,6 +365,7 @@ local single_shot_sound_effects_widgets = {
 	{ setting_id="lasgun_p2_m1", default_value="lasgun_p2_m1" },
 	{ setting_id="lasgun_p2_m2", default_value="lasgun_p2_m2" },
 	{ setting_id="lasgun_p2_m3", default_value="lasgun_p2_m3" },
+	{ setting_id="meltagun_p1_m1", default_value="meltagun_fire_v2" },
 	{ setting_id="missile_launcher", default_value="outlaw_missile_launcher_fire" },
 	{ setting_id="needlepistol_p1_m1", default_value="weapon_needle_pistol" },
 	{ setting_id="needlepistol_p1_m2", default_value="weapon_needle_pistol" },
